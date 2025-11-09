@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Perfect Circle 用户隐私政策</title>
+    <style>
+      :root {
+        color-scheme: light dark;
+        --background: #f5f7fa;
+        --foreground: #1f2933;
+        --accent: #4f46e5;
+        --card: #ffffff;
+        --muted: #52606d;
+        --border: rgba(148, 163, 184, 0.32);
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+          Helvetica, Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji";
+      }
+      @media (prefers-color-scheme: dark) {
+        :root {
+          --background: #0f172a;
+          --foreground: #f8fafc;
+          --accent: #818cf8;
+          --card: #1e293b;
+          --muted: #94a3b8;
+          --border: rgba(148, 163, 184, 0.2);
+        }
+      }
+      body {
+        margin: 0;
+        padding: 0;
+        background: var(--background);
+        color: var(--foreground);
+        line-height: 1.7;
+      }
+      header {
+        padding: 48px 24px 28px;
+        background: linear-gradient(
+            115deg,
+            rgba(14, 165, 233, 0.12),
+            rgba(59, 130, 246, 0.12)
+          ),
+          var(--background);
+        text-align: center;
+      }
+      header h1 {
+        margin: 0;
+        font-size: clamp(2rem, 5vw, 3rem);
+      }
+      header p {
+        max-width: 720px;
+        margin: 16px auto 0;
+        color: var(--muted);
+        font-size: 1.05rem;
+      }
+      main {
+        max-width: 920px;
+        margin: 0 auto;
+        padding: 36px 24px 64px;
+      }
+      section {
+        background: var(--card);
+        border-radius: 16px;
+        padding: 28px 26px;
+        margin-bottom: 24px;
+        border: 1px solid var(--border);
+        box-shadow: 0 16px 40px rgba(15, 23, 42, 0.06);
+      }
+      section h2 {
+        margin-top: 0;
+        font-size: 1.4rem;
+      }
+      section p,
+      section li {
+        font-size: 1rem;
+        color: var(--muted);
+      }
+      ul {
+        padding-left: 20px;
+      }
+      .tag {
+        display: inline-flex;
+        align-items: center;
+        gap: 6px;
+        background: rgba(79, 70, 229, 0.12);
+        color: var(--accent);
+        border-radius: 999px;
+        padding: 4px 12px;
+        font-weight: 600;
+        margin-bottom: 14px;
+      }
+      .actions {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 16px;
+        margin-top: 18px;
+      }
+      .actions a {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        gap: 8px;
+        padding: 12px 24px;
+        border-radius: 999px;
+        background: var(--accent);
+        color: #fff;
+        text-decoration: none;
+        font-weight: 600;
+        transition: transform 0.2s ease, box-shadow 0.2s ease;
+      }
+      .actions a.secondary {
+        background: transparent;
+        color: var(--accent);
+        border: 1px solid var(--accent);
+      }
+      .actions a:hover,
+      .actions a:focus-visible {
+        transform: translateY(-2px);
+        box-shadow: 0 14px 28px rgba(79, 70, 229, 0.3);
+      }
+      footer {
+        text-align: center;
+        padding: 24px 16px 48px;
+        color: var(--muted);
+        font-size: 0.95rem;
+      }
+      footer a {
+        color: var(--accent);
+        text-decoration: none;
+      }
+      footer a:hover,
+      footer a:focus-visible {
+        text-decoration: underline;
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <h1>Perfect Circle 用户隐私政策</h1>
+      <p>
+        我们重视您的隐私与数据安全。本页面详述 Perfect Circle 在应用内涉及的数据收集、使用与保护方式，帮助您清晰了解我们如何处理您的信息。
+      </p>
+    </header>
+    <main>
+      <section>
+        <div class="tag">数据收集</div>
+        <h2>我们收集哪些信息？</h2>
+        <p>
+          Perfect Circle 不会收集任何可识别个人身份的信息。应用只在本地记录游戏进度与设置数据（例如最佳成绩、偏好设置），用于提供核心功能与个性化体验，这些数据不会上传至服务器。
+        </p>
+      </section>
+      <section>
+        <div class="tag">数据用途</div>
+        <h2>数据如何被使用？</h2>
+        <ul>
+          <li>用于保存您的历史成绩与关卡进展，方便您随时继续挑战。</li>
+          <li>用于记忆您的个性化设置（例如音效、震动等），提升使用体验。</li>
+          <li>用于优化绘制评分机制，在本地改进反馈准确性。</li>
+        </ul>
+      </section>
+      <section>
+        <div class="tag">第三方服务</div>
+        <h2>第三方共享与传输</h2>
+        <p>
+          我们不接入广告或分析 SDK，也不会与第三方共享任何用户数据。应用全程离线运行，所有数据处理均在您的设备本地完成。
+        </p>
+      </section>
+      <section>
+        <div class="tag">用户权利</div>
+        <h2>您的选择与控制</h2>
+        <ul>
+          <li>您可在设备系统设置中删除应用，以清除全部本地数据。</li>
+          <li>如需技术支持或对隐私政策有疑问，欢迎通过电子邮件联系我们。</li>
+        </ul>
+        <div class="actions">
+          <a href="mailto:fangdev1063@gmail.com">联系开发者</a>
+          <a class="secondary" href="index.html">返回开发者页面</a>
+        </div>
+      </section>
+      <section>
+        <div class="tag">政策更新</div>
+        <h2>政策的变更</h2>
+        <p>
+          如本隐私政策有任何更新，我们将及时在本页面公布最新内容，并更新版本日期。建议您定期查阅以了解最新信息。
+        </p>
+        <p><strong>最近更新日期：</strong> <span id="policy-date"></span></p>
+      </section>
+    </main>
+    <footer>
+      <p>
+        如需进一步了解 Perfect Circle，请访问
+        <a href="index.html">开发者信息页面</a> 或发送邮件至
+        <a href="mailto:fangdev1063@gmail.com">fangdev1063@gmail.com</a>。
+      </p>
+    </footer>
+    <script>
+      const policyDate = new Date();
+      const format = new Intl.DateTimeFormat("zh-Hans-CN", {
+        year: "numeric",
+        month: "2-digit",
+        day: "2-digit",
+      });
+      document.getElementById("policy-date").textContent = format.format(
+        policyDate
+      );
+    </script>
+  </body>
+</html>
+

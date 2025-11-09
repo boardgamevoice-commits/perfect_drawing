@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Perfect Circle 开发者信息</title>
+    <style>
+      :root {
+        color-scheme: light dark;
+        --background: #f5f7fa;
+        --foreground: #1f2933;
+        --accent: #4f46e5;
+        --card: #ffffff;
+        --muted: #52606d;
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+          Helvetica, Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji";
+      }
+      @media (prefers-color-scheme: dark) {
+        :root {
+          --background: #0f172a;
+          --foreground: #f8fafc;
+          --accent: #818cf8;
+          --card: #1e293b;
+          --muted: #94a3b8;
+        }
+      }
+      body {
+        margin: 0;
+        padding: 0;
+        background: var(--background);
+        color: var(--foreground);
+        line-height: 1.6;
+      }
+      header {
+        padding: 56px 24px 32px;
+        text-align: center;
+        background: linear-gradient(
+            135deg,
+            rgba(79, 70, 229, 0.12),
+            rgba(14, 165, 233, 0.12)
+          ),
+          var(--background);
+      }
+      header h1 {
+        margin: 0;
+        font-size: clamp(2rem, 5vw, 3rem);
+        font-weight: 700;
+      }
+      header p {
+        max-width: 640px;
+        margin: 16px auto 0;
+        color: var(--muted);
+        font-size: 1.1rem;
+      }
+      main {
+        max-width: 900px;
+        margin: 0 auto;
+        padding: 40px 24px 80px;
+      }
+      section {
+        background: var(--card);
+        border-radius: 18px;
+        padding: 32px 28px;
+        margin-bottom: 28px;
+        box-shadow: 0 18px 45px rgba(15, 23, 42, 0.08);
+      }
+      section h2 {
+        margin-top: 0;
+        font-size: 1.6rem;
+      }
+      section p,
+      li {
+        font-size: 1rem;
+        color: var(--muted);
+      }
+      ul {
+        padding-left: 20px;
+      }
+      .highlight {
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+        background: rgba(79, 70, 229, 0.12);
+        color: var(--accent);
+        border-radius: 999px;
+        padding: 6px 14px;
+        font-weight: 600;
+        margin-bottom: 18px;
+      }
+      .cta {
+        text-align: center;
+        margin-top: 48px;
+      }
+      .cta a {
+        display: inline-block;
+        padding: 14px 28px;
+        background: var(--accent);
+        color: #fff;
+        border-radius: 999px;
+        text-decoration: none;
+        font-weight: 600;
+        transition: transform 0.2s ease, box-shadow 0.2s ease;
+      }
+      .cta a:hover,
+      .cta a:focus-visible {
+        transform: translateY(-2px);
+        box-shadow: 0 16px 32px rgba(79, 70, 229, 0.35);
+      }
+      footer {
+        text-align: center;
+        padding: 28px 16px;
+        color: var(--muted);
+        font-size: 0.9rem;
+      }
+      footer a {
+        color: var(--accent);
+        text-decoration: none;
+      }
+      footer a:hover,
+      footer a:focus-visible {
+        text-decoration: underline;
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <h1>Perfect Circle 开发者信息</h1>
+      <p>
+        欢迎来到 Perfect Circle 官方开发者页面。我们致力于为热爱挑战的玩家带来精准绘制与即刻反馈的独特体验。
+      </p>
+    </header>
+    <main>
+      <section>
+        <div class="highlight">团队简介</div>
+        <h2>关于我们</h2>
+        <p>
+          Perfect Circle 由独立开发者打造，专注于通过简单直觉的操作与严谨的算法评估，为用户提供充满趣味的几何绘制挑战。我们不断迭代体验，通过玩家反馈推进交互细节与表现力的提升。
+        </p>
+      </section>
+      <section>
+        <div class="highlight">联系方式</div>
+        <h2>与我们联络</h2>
+        <p>
+          如需技术支持、商务合作或媒体相关问题，欢迎通过电子邮件联系：
+        </p>
+        <p>
+          <strong>电子邮箱：</strong>
+          <a href="mailto:fangdev1063@gmail.com">fangdev1063@gmail.com</a>
+        </p>
+      </section>
+      <section>
+        <div class="highlight">核心理念</div>
+        <h2>产品亮点</h2>
+        <ul>
+          <li>灵活的关卡设计，鼓励玩家不断刷新自我极限。</li>
+          <li>即时评分与直观反馈，让每次绘制都充满成就感。</li>
+          <li>持续优化的算法支持，确保评分机制准确公平。</li>
+        </ul>
+      </section>
+      <div class="cta">
+        <a href="privacy.html">查看用户隐私政策</a>
+      </div>
+    </main>
+    <footer>
+      <p>
+        ©
+        <span id="year"></span>
+        Perfect Circle. 保留所有权利。
+        <a href="mailto:fangdev1063@gmail.com">联系开发者</a>
+      </p>
+    </footer>
+    <script>
+      const yearSpan = document.getElementById("year");
+      const now = new Date();
+      yearSpan.textContent = now.getFullYear();
+    </script>
+  </body>
+</html>
+
