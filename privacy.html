@@ -1,9 +1,9 @@
 <!DOCTYPE html>
-<html lang="zh-Hans">
+<html lang="en">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Perfect Circle 用户隐私政策</title>
+    <title>Perfect Drawing — Privacy Policy</title>
     <style>
       :root {
         color-scheme: light dark;
@@ -33,8 +33,25 @@
         color: var(--foreground);
         line-height: 1.7;
       }
+      .topbar {
+        max-width: 920px;
+        margin: 0 auto;
+        padding: 16px 24px 0;
+        display: flex;
+        justify-content: flex-end;
+      }
+      .lang-select {
+        background: var(--card);
+        color: var(--foreground);
+        border: 1px solid var(--border);
+        border-radius: 999px;
+        padding: 6px 14px;
+        font-size: 0.9rem;
+        font-weight: 600;
+        cursor: pointer;
+      }
       header {
-        padding: 48px 24px 28px;
+        padding: 36px 24px 28px;
         background: linear-gradient(
             115deg,
             rgba(14, 165, 233, 0.12),
@@ -106,17 +123,11 @@
         color: #fff;
         text-decoration: none;
         font-weight: 600;
-        transition: transform 0.2s ease, box-shadow 0.2s ease;
       }
       .actions a.secondary {
         background: transparent;
         color: var(--accent);
         border: 1px solid var(--accent);
-      }
-      .actions a:hover,
-      .actions a:focus-visible {
-        transform: translateY(-2px);
-        box-shadow: 0 14px 28px rgba(79, 70, 229, 0.3);
       }
       footer {
         text-align: center;
@@ -128,82 +139,230 @@
         color: var(--accent);
         text-decoration: none;
       }
-      footer a:hover,
-      footer a:focus-visible {
-        text-decoration: underline;
-      }
     </style>
   </head>
   <body>
+    <div class="topbar">
+      <select id="lang-picker" class="lang-select" aria-label="Language">
+        <option value="en">English</option>
+        <option value="zh-Hans">简体中文</option>
+        <option value="zh-Hant">繁體中文</option>
+        <option value="ja">日本語</option>
+        <option value="ko">한국어</option>
+        <option value="de">Deutsch</option>
+        <option value="fr">Français</option>
+        <option value="es">Español</option>
+        <option value="pt-BR">Português (Brasil)</option>
+      </select>
+    </div>
     <header>
-      <h1>Perfect Circle 用户隐私政策</h1>
-      <p>
-        我们重视您的隐私与数据安全。本页面详述 Perfect Circle 在应用内涉及的数据收集、使用与保护方式，帮助您清晰了解我们如何处理您的信息。
+      <h1 data-i18n="title">Perfect Drawing — Privacy Policy</h1>
+      <p data-i18n="subtitle">
+        We value your privacy and data security. This policy explains how Perfect Drawing handles information on your device.
       </p>
     </header>
     <main>
       <section>
-        <div class="tag">数据收集</div>
-        <h2>我们收集哪些信息？</h2>
-        <p>
-          Perfect Circle 不会收集任何可识别个人身份的信息。应用只在本地记录游戏进度与设置数据（例如最佳成绩、偏好设置），用于提供核心功能与个性化体验，这些数据不会上传至服务器。
+        <div class="tag" data-i18n="collectTag">Data Collection</div>
+        <h2 data-i18n="collectHeading">What Information Do We Collect?</h2>
+        <p data-i18n="collectBody">
+          Perfect Drawing does not collect, transmit, or store any personally identifiable information (PII). All game progress and preferences (such as your best scores for each geometric shape, tutorial status, and language preference) are stored strictly locally on your device using iOS UserDefaults and never leave your device.
         </p>
       </section>
       <section>
-        <div class="tag">数据用途</div>
-        <h2>数据如何被使用？</h2>
-        <ul>
-          <li>用于保存您的历史成绩与关卡进展，方便您随时继续挑战。</li>
-          <li>用于记忆您的个性化设置（例如音效、震动等），提升使用体验。</li>
-          <li>用于优化绘制评分机制，在本地改进反馈准确性。</li>
-        </ul>
-      </section>
-      <section>
-        <div class="tag">第三方服务</div>
-        <h2>第三方共享与传输</h2>
-        <p>
-          我们不接入广告或分析 SDK，也不会与第三方共享任何用户数据。应用全程离线运行，所有数据处理均在您的设备本地完成。
+        <div class="tag" data-i18n="thirdPartyTag">Third-Party Services</div>
+        <h2 data-i18n="thirdPartyHeading">No Tracking or Third-Party SDKs</h2>
+        <p data-i18n="thirdPartyBody">
+          We do not integrate any advertising networks, analytics SDKs, or third-party trackers. The application operates 100% offline on your device.
         </p>
       </section>
       <section>
-        <div class="tag">用户权利</div>
-        <h2>您的选择与控制</h2>
-        <ul>
-          <li>您可在设备系统设置中删除应用，以清除全部本地数据。</li>
-          <li>如需技术支持或对隐私政策有疑问，欢迎通过电子邮件联系我们。</li>
-        </ul>
+        <div class="tag" data-i18n="rightsTag">Your Control</div>
+        <h2 data-i18n="rightsHeading">Managing or Deleting Your Data</h2>
+        <p data-i18n="rightsBody">
+          You can reset individual or all best scores at any time inside the in-app Settings screen, or uninstall the app to permanently remove all local data. For any privacy questions, please contact us:
+        </p>
         <div class="actions">
-          <a href="mailto:fangdev1063@gmail.com">联系开发者</a>
-          <a class="secondary" href="index.html">返回开发者页面</a>
+          <a href="mailto:fangdev1063@gmail.com" data-i18n="contactBtn">Contact Developer</a>
+          <a class="secondary" href="index.html" data-i18n="backBtn">Back to Support Page</a>
         </div>
-      </section>
-      <section>
-        <div class="tag">政策更新</div>
-        <h2>政策的变更</h2>
-        <p>
-          如本隐私政策有任何更新，我们将及时在本页面公布最新内容，并更新版本日期。建议您定期查阅以了解最新信息。
-        </p>
-        <p><strong>最近更新日期：</strong> <span id="policy-date"></span></p>
       </section>
     </main>
     <footer>
       <p>
-        如需进一步了解 Perfect Circle，请访问
-        <a href="index.html">开发者信息页面</a> 或发送邮件至
-        <a href="mailto:fangdev1063@gmail.com">fangdev1063@gmail.com</a>。
+        <a href="index.html">Perfect Drawing v1.0.2</a> ·
+        <a href="terms.html">Terms of Use</a> ·
+        <a href="mailto:fangdev1063@gmail.com">fangdev1063@gmail.com</a>
       </p>
     </footer>
     <script>
-      const policyDate = new Date();
-      const format = new Intl.DateTimeFormat("zh-Hans-CN", {
-        year: "numeric",
-        month: "2-digit",
-        day: "2-digit",
-      });
-      document.getElementById("policy-date").textContent = format.format(
-        policyDate
-      );
+      const I18N = {
+        en: {
+          title: "Perfect Drawing — Privacy Policy",
+          subtitle: "We value your privacy and data security. This policy explains how Perfect Drawing handles information on your device.",
+          collectTag: "Data Collection",
+          collectHeading: "What Information Do We Collect?",
+          collectBody: "Perfect Drawing does not collect, transmit, or store any personally identifiable information (PII). All game progress and preferences (such as your best scores for each geometric shape, tutorial status, and language preference) are stored strictly locally on your device using iOS UserDefaults and never leave your device.",
+          thirdPartyTag: "Third-Party Services",
+          thirdPartyHeading: "No Tracking or Third-Party SDKs",
+          thirdPartyBody: "We do not integrate any advertising networks, analytics SDKs, or third-party trackers. The application operates 100% offline on your device.",
+          rightsTag: "Your Control",
+          rightsHeading: "Managing or Deleting Your Data",
+          rightsBody: "You can reset individual or all best scores at any time inside the in-app Settings screen, or uninstall the app to permanently remove all local data. For any privacy questions, please contact us:",
+          contactBtn: "Contact Developer",
+          backBtn: "Back to Support Page"
+        },
+        "zh-Hans": {
+          title: "Perfect Drawing 用户隐私政策",
+          subtitle: "我们高度重视您的隐私与数据安全。本页面说明 Perfect Drawing 在设备端的数据处理与保护方式。",
+          collectTag: "数据收集",
+          collectHeading: "我们收集哪些信息？",
+          collectBody: "Perfect Drawing 不会收集、上传或存储任何个人身份信息（PII）。应用仅通过系统 UserDefaults 在您的设备本地记录各几何图形的最佳成绩、教程状态及语言偏好，所有数据均保留在您的设备本地。",
+          thirdPartyTag: "第三方服务",
+          thirdPartyHeading: "零追踪与零第三方 SDK",
+          thirdPartyBody: "我们不接入任何广告或第三方统计分析 SDK，也不会与任何第三方共享数据。应用 100% 离线运行。",
+          rightsTag: "用户控制权",
+          rightsHeading: "管理与清除本地数据",
+          rightsBody: "您可随时在应用内“设置”页面一键清除单个或全部图形的最佳成绩，或通过卸载应用彻底删除所有本地数据。如有任何隐私相关疑问，欢迎联系我们：",
+          contactBtn: "联系开发者",
+          backBtn: "返回支持主页"
+        },
+        "zh-Hant": {
+          title: "Perfect Drawing 使用者隱私權政策",
+          subtitle: "我們高度重視您的隱私與資料安全。本頁面說明 Perfect Drawing 在裝置端的資料處理與保護方式。",
+          collectTag: "資料收集",
+          collectHeading: "我們收集哪些資訊？",
+          collectBody: "Perfect Drawing 不會收集、上傳或儲存任何個人身分資訊（PII）。應用僅透過系統 UserDefaults 在您的裝置本地記錄各幾何圖形的最佳成績、教學狀態及語言偏好，所有資料均保留在您的裝置本地。",
+          thirdPartyTag: "第三方服務",
+          thirdPartyHeading: "零追蹤與零第三方 SDK",
+          thirdPartyBody: "我們不接入任何廣告或第三方統計分析 SDK，也不會與任何第三方共享資料。應用 100% 離線運行。",
+          rightsTag: "使用者控制權",
+          rightsHeading: "管理與清除本地資料",
+          rightsBody: "您可隨時在應用內「設定」頁面一鍵清除單個或全部圖形的最佳成績，或透過解除安裝應用徹底刪除所有本地資料。如有任何隱私相關疑問，歡迎聯繫我們：",
+          contactBtn: "聯絡開發者",
+          backBtn: "返回支援主頁"
+        },
+        ja: {
+          title: "Perfect Drawing プライバシーポリシー",
+          subtitle: "当アプリはユーザーのプライバシーとデータセキュリティを最優先に考えています。本ページではデータの取り扱いについて説明します。",
+          collectTag: "データ収集",
+          collectHeading: "収集する情報について",
+          collectBody: "Perfect Drawing は個人を特定できる情報（PII）を一切収集・送信・保存しません。各図形のベストスコアやチュートリアル状態、言語設定などのデータは、お使いのデバイスの UserDefaults 内にのみローカル保存されます。",
+          thirdPartyTag: "第三者サービス",
+          thirdPartyHeading: "トラッキング・外部SDKゼロ",
+          thirdPartyBody: "広告ネットワークや外部解析SDKは一切組み込まれておらず、第三者へのデータ提供もありません。アプリは100%オフラインで動作します。",
+          rightsTag: "データの管理",
+          rightsHeading: "データの消去・管理方法",
+          rightsBody: "アプリ内の「設定」画面からいつでも個別またはすべてのベストスコアをリセットできます。また、アプリをアンインストールすることで端末内の全データが完全に削除されます。",
+          contactBtn: "開発者に連絡",
+          backBtn: "サポートページへ戻る"
+        },
+        ko: {
+          title: "Perfect Drawing 개인정보 처리방침",
+          subtitle: "저희는 사용자의 개인정보와 데이터 보안을 최우선으로 생각합니다. 본 방침은 기기 내 데이터 처리 방식을 설명합니다.",
+          collectTag: "데이터 수집",
+          collectHeading: "어떤 정보를 수집하나요?",
+          collectBody: "Perfect Drawing은 개인 식별 정보(PII)를 일절 수집, 전송 또는 저장하지 않습니다. 각 도형의 최고 기록, 튜토리얼 확인 여부 및 언어 설정은 기기 내 UserDefaults에만 로컬로 저장되며 외부로 전송되지 않습니다.",
+          thirdPartyTag: "타사 서비스",
+          thirdPartyHeading: "추적 및 외부 SDK 없음",
+          thirdPartyBody: "광고 네트워크, 분석 SDK 또는 타사 추적기를 포함하지 않습니다. 앱은 기기에서 100% 오프라인으로 작동합니다.",
+          rightsTag: "데이터 관리",
+          rightsHeading: "데이터 초기화 및 삭제",
+          rightsBody: "앱 내 '설정' 화면에서 언제든지 개별 또는 전체 기록을 초기화할 수 있으며, 앱을 삭제하면 모든 로컬 데이터가 영구 삭제됩니다.",
+          contactBtn: "개발자에게 문의",
+          backBtn: "지원 페이지로 돌아가기"
+        },
+        de: {
+          title: "Perfect Drawing — Datenschutzrichtlinie",
+          subtitle: "Wir schützen deine Privatsphäre. Diese Richtlinie erklärt, wie Perfect Drawing Daten auf deinem Gerät verarbeitet.",
+          collectTag: "Datenerfassung",
+          collectHeading: "Welche Daten erfassen wir?",
+          collectBody: "Perfect Drawing erfasst, überträgt oder speichert keinerlei personenbezogene Daten (PII). Alle Spielstände und Einstellungen (Rekorde, Anleitung-Status und Sprachauswahl) werden ausschließlich lokal über iOS UserDefaults auf deinem Gerät gespeichert.",
+          thirdPartyTag: "Drittanbieter",
+          thirdPartyHeading: "Kein Tracking & keine Drittanbieter-SDKs",
+          thirdPartyBody: "Wir integrieren keine Werbenetzwerke, Analyse-SDKs oder Tracker. Die App funktioniert zu 100 % offline.",
+          rightsTag: "Deine Kontrolle",
+          rightsHeading: "Daten verwalten oder löschen",
+          rightsBody: "Du kannst einzelne oder alle Rekorde jederzeit in den Einstellungen der App zurücksetzen oder die App deinstallieren, um alle lokalen Daten dauerhaft zu entfernen.",
+          contactBtn: "Entwickler kontaktieren",
+          backBtn: "Zurück zur Support-Seite"
+        },
+        fr: {
+          title: "Perfect Drawing — Politique de Confidentialité",
+          subtitle: "Nous accordons une importance primordiale à votre vie privée. Cette politique explique le fonctionnement local de Perfect Drawing.",
+          collectTag: "Collecte de Données",
+          collectHeading: "Quelles informations collectons-nous ?",
+          collectBody: "Perfect Drawing ne collecte, ne transmet ni ne stocke aucune donnée personnelle (PII). Vos meilleurs scores, l'état du tutoriel et la langue choisie sont enregistrés uniquement en local sur votre appareil via iOS UserDefaults.",
+          thirdPartyTag: "Services Tiers",
+          thirdPartyHeading: "Aucun Suivi ni SDK Tiers",
+          thirdPartyBody: "Nous n'intégrons aucun réseau publicitaire, outil d'analyse ou traceur tiers. L'application fonctionne 100 % hors ligne.",
+          rightsTag: "Votre Contrôle",
+          rightsHeading: "Gérer ou supprimer vos données",
+          rightsBody: "Vous pouvez réinitialiser vos scores à tout moment depuis l'écran Réglages de l'application, ou désinstaller l'application pour supprimer définitivement toutes les données locales.",
+          contactBtn: "Contacter le développeur",
+          backBtn: "Retour à l'assistance"
+        },
+        es: {
+          title: "Perfect Drawing — Política de Privacidad",
+          subtitle: "Valoramos tu privacidad y seguridad. Esta política explica cómo Perfect Drawing gestiona la información en tu dispositivo.",
+          collectTag: "Recopilación de Datos",
+          collectHeading: "¿Qué información recopilamos?",
+          collectBody: "Perfect Drawing no recopila, transmite ni almacena información personal identificable (PII). Todas tus mejores puntuaciones, estado del tutorial e idioma seleccionado se guardan únicamente de forma local en tu dispositivo mediante iOS UserDefaults.",
+          thirdPartyTag: "Servicios de Terceros",
+          thirdPartyHeading: "Sin Rastreo ni SDK de Terceros",
+          thirdPartyBody: "No integramos redes publicitarias, SDK de analítica ni rastreadores. La aplicación funciona 100 % sin conexión.",
+          rightsTag: "Tu Control",
+          rightsHeading: "Gestionar o eliminar tus datos",
+          rightsBody: "Puedes restablecer puntuaciones individuales o todas en cualquier momento desde Ajustes, o desinstalar la aplicación para eliminar permanentemente todos los datos locales.",
+          contactBtn: "Contactar al desarrollador",
+          backBtn: "Volver a Soporte"
+        },
+        "pt-BR": {
+          title: "Perfect Drawing — Política de Privacidade",
+          subtitle: "Valorizamos sua privacidade. Esta política explica como o Perfect Drawing lida com informações no seu dispositivo.",
+          collectTag: "Coleta de Dados",
+          collectHeading: "Quais informações coletamos?",
+          collectBody: "O Perfect Drawing não coleta, transmite nem armazena informações pessoais identificáveis (PII). Suas melhores pontuações, status do tutorial e preferência de idioma ficam salvos estritamente no seu dispositivo via iOS UserDefaults.",
+          thirdPartyTag: "Serviços de Terceiros",
+          thirdPartyHeading: "Sem Rastreamento ou SDKs de Terceiros",
+          thirdPartyBody: "Não integramos redes de anúncios, SDKs de análise ou rastreadores. O aplicativo funciona 100% offline.",
+          rightsTag: "Seu Controle",
+          rightsHeading: "Gerenciar ou excluir seus dados",
+          rightsBody: "Você pode redefinir pontuações individuais ou todas a qualquer momento na tela Ajustes do app, ou desinstalar o aplicativo para remover todos os dados locais.",
+          contactBtn: "Contatar o desenvolvedor",
+          backBtn: "Voltar ao Suporte"
+        }
+      };
+
+      function detectLang() {
+        const nav = (navigator.language || "en").toLowerCase();
+        if (nav.startsWith("zh") || nav.startsWith("yue")) {
+          return nav.includes("hant") || nav.includes("tw") || nav.includes("hk") || nav.includes("mo") ? "zh-Hant" : "zh-Hans";
+        }
+        if (nav.startsWith("ja")) return "ja";
+        if (nav.startsWith("ko")) return "ko";
+        if (nav.startsWith("de")) return "de";
+        if (nav.startsWith("fr")) return "fr";
+        if (nav.startsWith("es")) return "es";
+        if (nav.startsWith("pt")) return "pt-BR";
+        return "en";
+      }
+
+      function applyLang(lang) {
+        const dict = I18N[lang] || I18N.en;
+        document.documentElement.lang = lang;
+        document.title = dict.title;
+        document.querySelectorAll("[data-i18n]").forEach((el) => {
+          const key = el.getAttribute("data-i18n");
+          if (dict[key]) el.textContent = dict[key];
+        });
+      }
+
+      const picker = document.getElementById("lang-picker");
+      const initial = detectLang();
+      picker.value = initial;
+      applyLang(initial);
+      picker.addEventListener("change", (e) => applyLang(e.target.value));
     </script>
   </body>
 </html>
-

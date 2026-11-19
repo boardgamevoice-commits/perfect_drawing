@@ -1,0 +1,49 @@
+# Perfect Drawing Contest
+
+> Freehand one-stroke geometry precision game for iPhone, iPad, and iPhone Duo that scores your circle, star, heart, and polygons in real time — 100% offline and ad-free.
+
+Perfect Drawing Contest is an iPhone and iPad app that challenges you to draw a perfect circle and 6 classic geometric shapes freehand in one stroke — 100% offline, ad-free, and scored in real time with sub-degree mathematical accuracy.
+
+## Key features
+
+- 7 Geometric Challenges: Master the Circle, Equilateral Triangle, Square, Regular Pentagon, Regular Hexagon, Five-Pointed Star, and Parametric Heart.
+- Sub-Degree Mathematical Fitting Engine: Powered by Kasa least-squares circle fitting, polar line-equation circumradius inversion, and Golden-Section continuous orientation optimization (under 0.05 deg alignment).
+- Real-Time Accuracy Score & Heatmap: Watch your stroke shift from ruby red to emerald green and championship gold as you draw, complete with live potential score estimation and a magnetic closure snap ring.
+- Instant Structural Diagnostics: Inspect post-round diagnostic pills for Closure Gap, Corner Sharpness, Edge Straightness, Radial Symmetry, and Multi-Loop Overlap.
+- Grandmaster Ranks & Score Cards: Earn A, S, and S+ Mastery badges across all 7 shapes and share crisp score cards in one tap.
+- Built for iPhone, iPad & iPhone Duo: Adaptive layouts across compact screens, Split View, and unfolded dual-screen displays, with instant switching across 9 global languages.
+
+## Facts
+
+- Category: Games
+- Platform: iPhone / iPad
+
+## Links
+
+- [Download on the App Store](https://apps.apple.com/app/id6755077818)
+- [Official website](https://perfectdrawing.netlify.app/)
+- [Privacy policy](https://perfectdrawing.netlify.app/privacy)
+- [Terms of use](https://perfectdrawing.netlify.app/terms)
+- [Support](https://perfectdrawing.netlify.app)
+
+## FAQ
+
+### Is there an offline draw a perfect circle game for iPhone and iPad with no ads?
+
+Yes. Perfect Drawing Contest runs 100% offline on iPhone, iPad, and iPhone Duo with zero advertisements, zero tracking SDKs, and no account required. It is completely free to download and stores high scores strictly on your device.
+
+### Which geometric shapes can you practice in Perfect Drawing Contest?
+
+You can test your freehand precision across 7 geometric shapes in a single continuous stroke: Circle, Equilateral Triangle, Square, Regular Pentagon, Regular Hexagon, Five-Pointed Star, and Parametric Heart, earning A, S, and S+ Grandmaster ranks.
+
+### How is freehand drawing accuracy calculated?
+
+The app uses Kasa least-squares circle fitting, polar circumradius inversion, and Golden-Section continuous angle optimization (under 0.05-degree precision) combined with arc-length weighted 5% trimmed deviation, 36-sector angular coverage, and closure-gap diagnostics.
+
+### Does Perfect Drawing Contest support iPad Split View and iPhone Duo?
+
+Yes. Version 1.0.2 includes native adaptive layouts for iPhone, 4-orientation iPad Split View, and iPhone Duo 5.4-inch cover and 7.6-inch unfolded displays with 50/50 crease-safe action buttons.
+
+### Which languages are supported inside the app?
+
+Perfect Drawing Contest includes 9 built-in languages with instant in-app switching without restarting: English, Simplified Chinese, Traditional Chinese, Japanese, Korean, German, French, Spanish, and Brazilian Portuguese.

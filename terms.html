@@ -1,0 +1,381 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Perfect Drawing — Terms of Use</title>
+    <style>
+      :root {
+        color-scheme: light dark;
+        --background: #f5f7fa;
+        --foreground: #1f2933;
+        --accent: #4f46e5;
+        --card: #ffffff;
+        --muted: #52606d;
+        --border: rgba(148, 163, 184, 0.32);
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+          Helvetica, Arial, sans-serif;
+      }
+      @media (prefers-color-scheme: dark) {
+        :root {
+          --background: #0f172a;
+          --foreground: #f8fafc;
+          --accent: #818cf8;
+          --card: #1e293b;
+          --muted: #94a3b8;
+          --border: rgba(148, 163, 184, 0.2);
+        }
+      }
+      body {
+        margin: 0;
+        padding: 0;
+        background: var(--background);
+        color: var(--foreground);
+        line-height: 1.7;
+      }
+      .topbar {
+        max-width: 920px;
+        margin: 0 auto;
+        padding: 16px 24px 0;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+      }
+      .ver-pill {
+        font-size: 0.82rem;
+        font-weight: 600;
+        color: var(--muted);
+      }
+      .lang-select {
+        background: var(--card);
+        color: var(--foreground);
+        border: 1px solid var(--border);
+        border-radius: 999px;
+        padding: 6px 14px;
+        font-size: 0.9rem;
+        font-weight: 600;
+        cursor: pointer;
+      }
+      header {
+        padding: 36px 24px 28px;
+        background: linear-gradient(
+            115deg,
+            rgba(79, 70, 229, 0.12),
+            rgba(14, 165, 233, 0.12)
+          ),
+          var(--background);
+        text-align: center;
+      }
+      header h1 {
+        margin: 0;
+        font-size: clamp(2rem, 5vw, 3rem);
+      }
+      header p {
+        max-width: 720px;
+        margin: 16px auto 0;
+        color: var(--muted);
+        font-size: 1.05rem;
+      }
+      main {
+        max-width: 920px;
+        margin: 0 auto;
+        padding: 36px 24px 64px;
+      }
+      section {
+        background: var(--card);
+        border-radius: 16px;
+        padding: 28px 26px;
+        margin-bottom: 24px;
+        border: 1px solid var(--border);
+        box-shadow: 0 16px 40px rgba(15, 23, 42, 0.06);
+      }
+      section h2 {
+        margin-top: 0;
+        font-size: 1.4rem;
+      }
+      section p,
+      section li {
+        font-size: 1rem;
+        color: var(--muted);
+      }
+      .tag {
+        display: inline-flex;
+        align-items: center;
+        gap: 6px;
+        background: rgba(79, 70, 229, 0.12);
+        color: var(--accent);
+        border-radius: 999px;
+        padding: 4px 12px;
+        font-weight: 600;
+        margin-bottom: 14px;
+      }
+      .actions {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 16px;
+        margin-top: 18px;
+      }
+      .actions a {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        padding: 12px 24px;
+        border-radius: 999px;
+        background: var(--accent);
+        color: #fff;
+        text-decoration: none;
+        font-weight: 600;
+      }
+      .actions a.secondary {
+        background: transparent;
+        color: var(--accent);
+        border: 1px solid var(--accent);
+      }
+      footer {
+        text-align: center;
+        padding: 24px 16px 48px;
+        color: var(--muted);
+        font-size: 0.95rem;
+      }
+      footer a {
+        color: var(--accent);
+        text-decoration: none;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="topbar">
+      <span class="ver-pill">Perfect Drawing v1.0.2</span>
+      <select id="lang-picker" class="lang-select" aria-label="Language">
+        <option value="en">English</option>
+        <option value="zh-Hans">简体中文</option>
+        <option value="zh-Hant">繁體中文</option>
+        <option value="ja">日本語</option>
+        <option value="ko">한국어</option>
+        <option value="de">Deutsch</option>
+        <option value="fr">Français</option>
+        <option value="es">Español</option>
+        <option value="pt-BR">Português (Brasil)</option>
+      </select>
+    </div>
+    <header>
+      <h1 data-i18n="title">Perfect Drawing — Terms of Use</h1>
+      <p data-i18n="subtitle">
+        Please read these Terms of Use carefully before using Perfect Drawing Contest on iPhone, iPad, or iPhone Duo.
+      </p>
+    </header>
+    <main>
+      <section>
+        <div class="tag" data-i18n="licenseTag">License & Usage</div>
+        <h2 data-i18n="licenseHeading">Personal & Non-Commercial License</h2>
+        <p data-i18n="licenseBody">
+          Subject to Apple's Standard Licensed Application End User License Agreement (EULA), you are granted a personal, non-exclusive, non-transferable license to download and use Perfect Drawing Contest on Apple-branded iOS and iPadOS devices that you own or control. All mathematical fitting algorithms, visual interface designs, and branding remain the intellectual property of Dev Fang.
+        </p>
+      </section>
+      <section>
+        <div class="tag" data-i18n="offlineTag">Local Storage &Generated Content</div>
+        <h2 data-i18n="offlineHeading">Offline Operation & Score Cards</h2>
+        <p data-i18n="offlineBody">
+          Perfect Drawing Contest runs 100% offline with zero user accounts, zero cloud sync, and zero in-app purchases or advertisements. Score card images generated via the in-app Share feature are created locally on your device for personal sharing. Local high scores stored in UserDefaults may be cleared at any time in Settings or by uninstalling the app.
+        </p>
+      </section>
+      <section>
+        <div class="tag" data-i18n="warrantyTag">Disclaimer & Contact</div>
+        <h2 data-i18n="warrantyHeading">As-Is Provision & Developer Support</h2>
+        <p data-i18n="warrantyBody">
+          The application is provided "as is" for casual entertainment, focus practice, and geometric education without warranties of any kind. For questions regarding these Terms or technical support, contact us anytime:
+        </p>
+        <div class="actions">
+          <a href="mailto:fangdev1063@gmail.com" data-i18n="contactBtn">Contact Developer</a>
+          <a class="secondary" href="privacy.html" data-i18n="privacyBtn">Privacy Policy</a>
+          <a class="secondary" href="index.html" data-i18n="backBtn">Back to Home</a>
+        </div>
+      </section>
+    </main>
+    <footer>
+      <p>
+        <a href="index.html">Perfect Drawing</a> ·
+        <a href="privacy.html">Privacy Policy</a> ·
+        <a href="mailto:fangdev1063@gmail.com">fangdev1063@gmail.com</a>
+      </p>
+    </footer>
+    <script>
+      const I18N = {
+        en: {
+          title: "Perfect Drawing — Terms of Use",
+          subtitle: "Please read these Terms of Use carefully before using Perfect Drawing Contest on iPhone, iPad, or iPhone Duo.",
+          licenseTag: "License & Usage",
+          licenseHeading: "Personal & Non-Commercial License",
+          licenseBody: "Subject to Apple's Standard Licensed Application End User License Agreement (EULA), you are granted a personal, non-exclusive, non-transferable license to download and use Perfect Drawing Contest on Apple-branded iOS and iPadOS devices that you own or control.",
+          offlineTag: "Local Storage & Score Cards",
+          offlineHeading: "Offline Operation & Score Cards",
+          offlineBody: "Perfect Drawing Contest runs 100% offline with zero user accounts, zero cloud sync, and zero advertisements. Score cards generated in-app are rendered locally on your device. Local high scores stored in UserDefaults can be reset anytime in Settings.",
+          warrantyTag: "Disclaimer & Contact",
+          warrantyHeading: "As-Is Provision & Developer Support",
+          warrantyBody: "The application is provided \"as is\" for casual entertainment and geometric skill practice without warranties of any kind. For support or inquiries, contact us anytime:",
+          contactBtn: "Contact Developer",
+          privacyBtn: "Privacy Policy",
+          backBtn: "Back to Home"
+        },
+        "zh-Hans": {
+          title: "Perfect Drawing 服务条款与使用协议",
+          subtitle: "在 iPhone、iPad 或 iPhone Duo 上使用 Perfect Drawing Contest 前，请仔细阅读本使用条款。",
+          licenseTag: "授权许可",
+          licenseHeading: "个人非商业使用许可",
+          licenseBody: "依据 Apple 标准终端用户许可协议（Standard EULA），我们授予您在本人拥有或控制的 Apple iOS / iPadOS 设备上下载并使用 Perfect Drawing Contest 的个人、非独占、不可转让许可。",
+          offlineTag: "本地存储与战绩分享",
+          offlineHeading: "纯离线运行与战绩海报",
+          offlineBody: "本应用 100% 纯本地离线运行，无账号体系、无云端上传、无内购扣费与第三方广告。应用内生成的战绩分享卡片完全在本地渲染，您可随时在“设置”中重置本地最高分记录。",
+          warrantyTag: "免责声明与联系",
+          warrantyHeading: "按现状提供与技术支持",
+          warrantyBody: "本应用按“现状”提供，仅用于休闲益智与几何手眼协调练习。如有任何条款疑问或技术反馈，欢迎随时联系：",
+          contactBtn: "联系开发者",
+          privacyBtn: "隐私政策",
+          backBtn: "返回主页"
+        },
+        "zh-Hant": {
+          title: "Perfect Drawing 服務條款與使用協議",
+          subtitle: "在 iPhone、iPad 或 iPhone Duo 上使用 Perfect Drawing Contest 前，請仔細閱讀本使用條款。",
+          licenseTag: "授權許可",
+          licenseHeading: "個人非商業使用許可",
+          licenseBody: "依據 Apple 標準終端使用者授權合約（Standard EULA），我們授予您在本人擁有或控制的 Apple iOS / iPadOS 裝置上下載並使用 Perfect Drawing Contest 的個人、非獨佔、不可轉讓許可。",
+          offlineTag: "本地儲存與戰績分享",
+          offlineHeading: "純離線運行與戰績海報",
+          offlineBody: "本應用 100% 純本地離線運行，無帳號體系、無雲端上傳、無內購與第三方廣告。戰績分享卡片完全在本地渲染，您可隨時在「設定」中重設本地最高分紀錄。",
+          warrantyTag: "免責聲明與聯繫",
+          warrantyHeading: "按現狀提供與技術支援",
+          warrantyBody: "本應用按「現狀」提供，僅用於休閒益智與幾何手眼協調練習。如有任何疑問或建議，歡迎隨時聯繫：",
+          contactBtn: "聯絡開發者",
+          privacyBtn: "隱私權政策",
+          backBtn: "返回主頁"
+        },
+        ja: {
+          title: "Perfect Drawing 利用規約",
+          subtitle: "Perfect Drawing Contest をご利用いただく前に、本利用規約をご確認ください。",
+          licenseTag: "ライセンス",
+          licenseHeading: "個人利用ライセンス",
+          licenseBody: "Apple 標準エンドユーザ使用許諾契約（Standard EULA）に基づき、ご自身が所有または管理する iOS / iPadOS デバイスで本アプリを利用する非独占的ライセンスが付与されます。",
+          offlineTag: "ローカル保存と共有",
+          offlineHeading: "完全オフライン動作とスコアカード",
+          offlineBody: "本アプリはアカウント登録・広告・課金なしで100%オフライン動作します。生成されたスコアカードは端末内で処理され、ベストスコアは設定画面からいつでもリセット可能です。",
+          warrantyTag: "免責事項・連絡先",
+          warrantyHeading: "現状有姿での提供とサポート",
+          warrantyBody: "本アプリは娯楽および幾何学トレーニング目的で「現状有姿」で提供されます。ご質問やサポートは以下までご連絡ください：",
+          contactBtn: "開発者に連絡",
+          privacyBtn: "プライバシーポリシー",
+          backBtn: "ホームへ戻る"
+        },
+        ko: {
+          title: "Perfect Drawing 이용약관",
+          subtitle: "Perfect Drawing Contest를 이용하기 전에 본 이용약관을 확인해 주세요.",
+          licenseTag: "라이선스",
+          licenseHeading: "개인 사용 라이선스",
+          licenseBody: "Apple 표준 최종 사용자 사용권 계약(EULA)에 따라 본인 소유의 iOS 및 iPadOS 기기에서 앱을 사용할 수 있는 개인적·비독점적 라이선스가 부여됩니다.",
+          offlineTag: "로컬 저장 및 공유",
+          offlineHeading: "100% 오프라인 작동 및 점수 카드",
+          offlineBody: "본 앱은 계정, 광고, 인앱 결제 없이 기기에서 100% 오프라인으로 작동합니다. 최고 기록은 기기 내에 저장되며 설정에서 언제든 초기화할 수 있습니다.",
+          warrantyTag: "면책 조항 및 문의",
+          warrantyHeading: "지원 및 문의처",
+          warrantyBody: "본 앱은 캐주얼 게임 및 도형 감각 연습용으로 '있는 그대로' 제공됩니다. 문의 사항은 이메일로 연락해 주세요:",
+          contactBtn: "개발자에게 문의",
+          privacyBtn: "개인정보 처리방침",
+          backBtn: "홈으로 돌아가기"
+        },
+        de: {
+          title: "Perfect Drawing — Nutzungsbedingungen",
+          subtitle: "Bitte lies diese Nutzungsbedingungen vor der Verwendung von Perfect Drawing Contest sorgfältig durch.",
+          licenseTag: "Lizenz",
+          licenseHeading: "Persönliche Nutzungslizenz",
+          licenseBody: "Gemäß Apples Standard-EULA erhältst du eine persönliche, nicht übertragbare Lizenz zur Nutzung von Perfect Drawing Contest auf deinen iOS- und iPadOS-Geräten.",
+          offlineTag: "Lokale Speicherung",
+          offlineHeading: "100 % Offline-Betrieb & Score-Karten",
+          offlineBody: "Die App läuft zu 100 % offline ohne Benutzerkonto, ohne Werbung und ohne In-App-Käufe. Lokale Rekorde können jederzeit in den Einstellungen zurückgesetzt werden.",
+          warrantyTag: "Haftungsausschluss & Kontakt",
+          warrantyHeading: "Bereitstellung & Entwickler-Support",
+          warrantyBody: "Die App wird ohne Gewährleistung für Unterhaltungs- und Übungszwecke bereitgestellt. Bei Fragen erreichst du uns jederzeit:",
+          contactBtn: "Entwickler kontaktieren",
+          privacyBtn: "Datenschutzrichtlinie",
+          backBtn: "Zur Startseite"
+        },
+        fr: {
+          title: "Perfect Drawing — Conditions d'Utilisation",
+          subtitle: "Veuillez lire attentivement ces conditions avant d'utiliser Perfect Drawing Contest.",
+          licenseTag: "Licence",
+          licenseHeading: "Licence d'utilisation personnelle",
+          licenseBody: "Conformément au CLUF standard d'Apple (Standard EULA), vous bénéficiez d'une licence personnelle et non transférable pour utiliser Perfect Drawing Contest sur vos appareils iOS et iPadOS.",
+          offlineTag: "Stockage Local",
+          offlineHeading: "Fonctionnement 100 % hors ligne",
+          offlineBody: "L'application fonctionne 100 % hors ligne sans compte, sans publicité et sans achat intégré. Vos scores locaux peuvent être réinitialisés à tout moment dans les Réglages.",
+          warrantyTag: "Responsabilité & Contact",
+          warrantyHeading: "Assistance développeur",
+          warrantyBody: "L'application est fournie « en l'état » à des fins de divertissement et d'entraînement géométrique. Pour toute question, contactez-nous :",
+          contactBtn: "Contacter le développeur",
+          privacyBtn: "Confidentialité",
+          backBtn: "Retour à l'accueil"
+        },
+        es: {
+          title: "Perfect Drawing — Términos de Uso",
+          subtitle: "Lee atentamente estos Términos de Uso antes de utilizar Perfect Drawing Contest.",
+          licenseTag: "Licencia",
+          licenseHeading: "Licencia de uso personal",
+          licenseBody: "Sujeto al CLUF estándar de Apple (Standard EULA), se te concede una licencia personal y no transferible para usar Perfect Drawing Contest en tus dispositivos iOS y iPadOS.",
+          offlineTag: "Almacenamiento Local",
+          offlineHeading: "Operación 100 % sin conexión",
+          offlineBody: "La aplicación funciona 100 % sin conexión, sin cuentas, sin anuncios y sin compras integradas. Puedes restablecer tus récords locales en cualquier momento desde Ajustes.",
+          warrantyTag: "Aviso Legal y Contacto",
+          warrantyHeading: "Soporte del desarrollador",
+          warrantyBody: "La aplicación se proporciona «tal cual» con fines recreativos y educativos. Para cualquier consulta, contáctanos:",
+          contactBtn: "Contactar al desarrollador",
+          privacyBtn: "Privacidad",
+          backBtn: "Volver al inicio"
+        },
+        "pt-BR": {
+          title: "Perfect Drawing — Termos de Uso",
+          subtitle: "Leia estes Termos de Uso com atenção antes de usar o Perfect Drawing Contest.",
+          licenseTag: "Licença",
+          licenseHeading: "Licença de uso pessoal",
+          licenseBody: "Sujeito ao EULA Padrão da Apple, você recebe uma licença pessoal e intransferível para usar o Perfect Drawing Contest em seus dispositivos iOS e iPadOS.",
+          offlineTag: "Armazenamento Local",
+          offlineHeading: "Operação 100% offline",
+          offlineBody: "O aplicativo funciona 100% offline, sem contas, sem anúncios e sem compras no app. Seus recordes locais podem ser redefinidos a qualquer momento em Ajustes.",
+          warrantyTag: "Isenção e Contato",
+          warrantyHeading: "Suporte do desenvolvedor",
+          warrantyBody: "O aplicativo é fornecido \"como está\" para entretenimento casual e prática geométrica. Para dúvidas ou suporte, fale conosco:",
+          contactBtn: "Contatar o desenvolvedor",
+          privacyBtn: "Privacidade",
+          backBtn: "Voltar ao início"
+        }
+      };
+
+      function detectLang() {
+        const nav = (navigator.language || "en").toLowerCase();
+        if (nav.startsWith("zh") || nav.startsWith("yue")) {
+          return nav.includes("hant") || nav.includes("tw") || nav.includes("hk") || nav.includes("mo") ? "zh-Hant" : "zh-Hans";
+        }
+        if (nav.startsWith("ja")) return "ja";
+        if (nav.startsWith("ko")) return "ko";
+        if (nav.startsWith("de")) return "de";
+        if (nav.startsWith("fr")) return "fr";
+        if (nav.startsWith("es")) return "es";
+        if (nav.startsWith("pt")) return "pt-BR";
+        return "en";
+      }
+
+      function applyLang(lang) {
+        const dict = I18N[lang] || I18N.en;
+        document.documentElement.lang = lang;
+        document.title = dict.title;
+        document.querySelectorAll("[data-i18n]").forEach((el) => {
+          const key = el.getAttribute("data-i18n");
+          if (dict[key]) el.textContent = dict[key];
+        });
+      }
+
+      const picker = document.getElementById("lang-picker");
+      const initial = detectLang();
+      picker.value = initial;
+      applyLang(initial);
+      picker.addEventListener("change", (e) => applyLang(e.target.value));
+    </script>
+  </body>
+</html>
