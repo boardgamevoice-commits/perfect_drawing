@@ -4,7 +4,7 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta name="apple-itunes-app" content="app-id=6755077818" />
-    <meta name="description" content="Perfect Drawing Contest v1.0.2 — Freehand one-stroke geometry precision game for iPhone, iPad, and iPhone Duo. Draw a 99% perfect circle, star, heart & polygons offline with zero ads." />
+    <meta name="description" content="Perfect Drawing Contest v1.1.0 — Freehand one-stroke geometry precision game for iPhone, iPad, and iPhone Duo. Master 40 shapes across 6 categories offline with zero ads." />
     <link rel="icon" type="image/png" href="assets/app_icon.png" />
     <title>Perfect Drawing Contest — Official Support & Developer Page</title>
     <script type="application/ld+json">
@@ -14,7 +14,7 @@
         {
           "@type": "MobileApplication",
           "name": "Perfect Drawing Contest",
-          "description": "Perfect Drawing Contest is an iPhone and iPad app that challenges you to draw a perfect circle and 6 classic geometric shapes freehand in one stroke — 100% offline, ad-free, and scored in real time with sub-degree mathematical accuracy.",
+          "description": "Perfect Drawing Contest is an iPhone and iPad app that challenges you to draw a perfect circle and 39 more geometric shapes freehand in one stroke — 100% offline, ad-free, and scored in real time with sub-degree mathematical accuracy.",
           "operatingSystem": "iOS",
           "applicationCategory": "GameApplication",
           "inLanguage": "en-US",
@@ -23,7 +23,7 @@
             "price": "0",
             "priceCurrency": "USD"
           },
-          "softwareVersion": "1.0.2",
+          "softwareVersion": "1.1.0",
           "downloadUrl": "https://apps.apple.com/app/id6755077818",
           "installUrl": "https://apps.apple.com/app/id6755077818",
           "url": "https://perfectdrawing.netlify.app/",
@@ -49,7 +49,7 @@
               "name": "Which geometric shapes can you practice in Perfect Drawing Contest?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "You can test your freehand precision across 7 geometric shapes in a single continuous stroke: Circle, Equilateral Triangle, Square, Regular Pentagon, Regular Hexagon, Five-Pointed Star, and Parametric Heart, earning A, S, and S+ Grandmaster ranks."
+                "text": "You can test your freehand precision across 40 one-stroke shapes organized into 6 categories: Classic Geometry (Circle, Triangle, Square, Pentagon, Hexagon, Octagon, Golden Rectangle, Diamond, Trapezoid), Lines & Angles, Math Curves (Ellipse, Semicircle, Spiral, Sine Wave, Parabola, S-Curve, Heart), Stars & Nature, Iconic Symbols, and Master One-Stroke (Infinity, Pentagram, Hourglass, Trefoil Knot, Lightning, Euler House)."
               }
             },
             {
@@ -57,7 +57,7 @@
               "name": "How is freehand drawing accuracy calculated?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "The app uses Kasa least-squares circle fitting, polar circumradius inversion, and Golden-Section continuous angle optimization (under 0.05-degree precision) combined with arc-length weighted 5% trimmed deviation, 36-sector angular coverage, and closure-gap diagnostics."
+                "text": "The app combines Kasa circle fitting, Fitzgibbon direct ellipse fitting, Archimedean spiral regression, closed-form 2D Procrustes alignment, IStraw corner detection, bidirectional Chamfer coverage, and Discrete Frechet path order analysis with arc-length weighted 5% trimmed deviation and strict 15-degree tilt diagnostics."
               }
             },
             {
@@ -65,7 +65,7 @@
               "name": "Does Perfect Drawing Contest support iPad Split View and iPhone Duo?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "Yes. Version 1.0.2 includes native adaptive layouts for iPhone, 4-orientation iPad Split View, and iPhone Duo 5.4-inch cover and 7.6-inch unfolded displays with 50/50 crease-safe action buttons."
+                "text": "Yes. Version 1.1.0 includes native adaptive layouts for iPhone, 4-orientation iPad Split View, and iPhone Duo 5.4-inch cover and 7.6-inch unfolded displays with a 4-column crease-safe Shape Library and 50/50 Result controls."
               }
             },
             {
@@ -250,7 +250,7 @@
   </head>
   <body>
     <div class="topbar" style="justify-content: space-between; align-items: center;">
-      <span class="ver-pill">Perfect Drawing Contest v1.0.2</span>
+      <span class="ver-pill">Perfect Drawing Contest v1.1.0</span>
       <select id="lang-picker" class="lang-select" aria-label="Language">
         <option value="en">English</option>
         <option value="zh-Hans">简体中文</option>
@@ -267,7 +267,7 @@
       <img src="assets/app_icon.png" alt="Perfect Drawing App Icon" class="hero-icon" />
       <h1 data-i18n="title">Perfect Drawing — Official Support</h1>
       <p data-i18n="subtitle">
-        Welcome to the official support page for Perfect Drawing. Master 7 classic geometric shapes in a single stroke with real-time mathematical precision scoring.
+        Welcome to the official support page for Perfect Drawing. Master 40 one-stroke shapes across 6 categories with real-time mathematical precision scoring — 100% offline and ad-free.
       </p>
       <div class="cta" style="margin-top: 24px;">
         <a href="https://apps.apple.com/app/id6755077818" target="_blank" rel="noopener">Download on the App Store</a>
@@ -278,7 +278,7 @@
         <div class="highlight" data-i18n="aboutTag">About the App</div>
         <h2 data-i18n="aboutHeading">Precision Geometry Challenge</h2>
         <p data-i18n="aboutBody">
-          Perfect Drawing challenges your hand-eye coordination across 7 geometric shapes: Circle, Triangle, Square, Pentagon, Hexagon, Star, and Heart. Powered by continuous golden-section geometric fitting and arclength-weighted evaluation, every stroke receives instant visual, diagnostic, and haptic feedback.
+          Perfect Drawing challenges your steady hand across 40 one-stroke shapes in 6 categories: Classic Geometry, Lines &amp; Angles, Math Curves (Ellipse, Spiral, Sine Wave, Parabola, Heart), Stars &amp; Nature, Iconic Symbols, and Master One-Stroke (Infinity, Pentagram, Trefoil Knot, Euler House). Powered by IStraw corner detection, closed-form 2D Procrustes alignment, Fitzgibbon ellipse fitting, and bidirectional Chamfer/Frechet diagnostics, every stroke receives instant visual, diagnostic, and haptic feedback.
         </p>
       </section>
       <section id="faq" class="faq" lang="en-US">
@@ -290,15 +290,15 @@
         </details>
         <details class="faq-item">
           <summary>Which geometric shapes can you practice in Perfect Drawing Contest?</summary>
-          <p>You can test your freehand precision across 7 geometric shapes in a single continuous stroke: Circle, Equilateral Triangle, Square, Regular Pentagon, Regular Hexagon, Five-Pointed Star, and Parametric Heart, earning A, S, and S+ Grandmaster ranks.</p>
+          <p>You can test your freehand precision across 40 one-stroke shapes organized into 6 categories: Classic Geometry (Circle, Triangle, Square, Pentagon, Hexagon, Octagon, Golden Rectangle, Diamond, Trapezoid), Lines &amp; Angles, Math Curves (Ellipse, Semicircle, Spiral, Sine Wave, Parabola, S-Curve, Heart), Stars &amp; Nature, Iconic Symbols, and Master One-Stroke (Infinity, Pentagram, Hourglass, Trefoil Knot, Lightning, Euler House).</p>
         </details>
         <details class="faq-item">
           <summary>How is freehand drawing accuracy calculated?</summary>
-          <p>The app uses Kasa least-squares circle fitting, polar circumradius inversion, and Golden-Section continuous angle optimization (under 0.05-degree precision) combined with arc-length weighted 5% trimmed deviation, 36-sector angular coverage, and closure-gap diagnostics.</p>
+          <p>The app combines Kasa circle fitting, Fitzgibbon direct ellipse fitting, Archimedean spiral regression, closed-form 2D Procrustes alignment, IStraw corner detection, bidirectional Chamfer coverage, and Discrete Frechet path order analysis with arc-length weighted 5% trimmed deviation and strict 15-degree tilt diagnostics.</p>
         </details>
         <details class="faq-item">
           <summary>Does Perfect Drawing Contest support iPad Split View and iPhone Duo?</summary>
-          <p>Yes. Version 1.0.2 includes native adaptive layouts for iPhone, 4-orientation iPad Split View, and iPhone Duo 5.4-inch cover and 7.6-inch unfolded displays with 50/50 crease-safe action buttons.</p>
+          <p>Yes. Version 1.1.0 includes native adaptive layouts for iPhone, 4-orientation iPad Split View, and iPhone Duo 5.4-inch cover and 7.6-inch unfolded displays with a 4-column crease-safe Shape Library and 50/50 Result controls.</p>
         </details>
         <details class="faq-item">
           <summary>Which languages are supported inside the app?</summary>
@@ -323,7 +323,7 @@
     </main>
     <footer>
       <p>
-        © <span id="year"></span> Perfect Drawing Contest (v1.0.2) ·
+        © <span id="year"></span> Perfect Drawing Contest (v1.1.0) ·
         <a href="privacy.html">Privacy Policy</a> ·
         <a href="terms.html">Terms of Use</a> ·
         <a href="mailto:fangdev1063@gmail.com" data-i18n="contactLink">Contact Developer</a>
@@ -333,10 +333,10 @@
       const I18N = {
         en: {
           title: "Perfect Drawing — Official Support",
-          subtitle: "Welcome to the official support page for Perfect Drawing. Master 7 classic geometric shapes in a single stroke with real-time mathematical precision scoring.",
+          subtitle: "Welcome to the official support page for Perfect Drawing. Master 40 one-stroke shapes across 6 categories with real-time mathematical precision scoring — 100% offline and ad-free.",
           aboutTag: "About the App",
           aboutHeading: "Precision Geometry Challenge",
-          aboutBody: "Perfect Drawing challenges your hand-eye coordination across 7 geometric shapes: Circle, Triangle, Square, Pentagon, Hexagon, Star, and Heart. Powered by continuous golden-section geometric fitting and arclength-weighted evaluation, every stroke receives instant visual, diagnostic, and haptic feedback.",
+          aboutBody: "Perfect Drawing challenges your steady hand across 40 one-stroke shapes in 6 categories: Classic Geometry, Lines & Angles, Math Curves (Ellipse, Spiral, Sine Wave, Parabola, Heart), Stars & Nature, Iconic Symbols, and Master One-Stroke (Infinity, Pentagram, Trefoil Knot, Euler House). Powered by IStraw corner detection, closed-form 2D Procrustes alignment, Fitzgibbon ellipse fitting, and bidirectional Chamfer/Frechet diagnostics, every stroke receives instant visual, diagnostic, and haptic feedback.",
           contactTag: "Support & Contact",
           contactHeading: "Get in Touch",
           contactBody: "For technical support, feedback, or inquiries, please reach out via email:",
@@ -345,10 +345,10 @@
         },
         "zh-Hans": {
           title: "Perfect Drawing 开发者与支持信息",
-          subtitle: "欢迎来到 Perfect Drawing 官方支持页面。一笔挑战 7 大经典几何图形，体验毫米级数学拟合与实时色彩评分反馈。",
+          subtitle: "欢迎来到 Perfect Drawing 官方支持页面。一笔挑战 6 大分类共 40 种几何图形，体验新一代混合数学拟合与实时色彩评分反馈，100% 离线零广告。",
           aboutTag: "应用简介",
           aboutHeading: "极致几何手绘挑战",
-          aboutBody: "Perfect Drawing 支持圆形、三角形、正方形、五边形、六边形、五角星与爱心共 7 种几何图形挑战。基于黄金分割极坐标拟合与弧长加权算法，每次绘制均可获得实时色彩轨迹、结构扣分诊断与多阶段触觉反馈。",
+          aboutBody: "Perfect Drawing 全面覆盖经典几何、线条与角度、数学曲线（椭圆、半圆、螺旋、正弦波、抛物线、爱心）、星芒与自然、经典符号与大师一笔画（无穷大、五芒星、沙漏、三叶结、闪电、欧拉房子）共 40 种一笔挑战。融合 IStraw 拐点检测、2D Procrustes 对齐与 Fitzgibbon 椭圆拟合，每次绘制均可获得实时热力轨迹、结构扣分诊断与触觉反馈。",
           contactTag: "联系方式",
           contactHeading: "与我们联络",
           contactBody: "如需技术支持、问题反馈或商务合作，欢迎通过电子邮件联系：",
@@ -357,10 +357,10 @@
         },
         "zh-Hant": {
           title: "Perfect Drawing 開發者與支援資訊",
-          subtitle: "歡迎來到 Perfect Drawing 官方支援頁面。一筆挑戰 7 大經典幾何圖形，體驗精準數學擬合與即時色彩評分回饋。",
+          subtitle: "歡迎來到 Perfect Drawing 官方支援頁面。一筆挑戰 6 大分類共 40 種幾何圖形，體驗混合數學擬合與即時色彩評分回饋，100% 離線零廣告。",
           aboutTag: "應用簡介",
           aboutHeading: "極致幾何手繪挑戰",
-          aboutBody: "Perfect Drawing 支援圓形、三角形、正方形、五邊形、六邊形、五角星與愛心共 7 種幾何圖形挑戰。基於黃金分割極座標擬合與弧長加權演算法，每次繪製均可獲得即時色彩軌跡、結構扣分診斷與多階段觸覺回饋。",
+          aboutBody: "Perfect Drawing 涵蓋經典幾何、線條與角度、數學曲線（橢圓、螺旋、正弦波、拋物線、愛心）、星芒與自然、經典符號與大師一筆畫（無窮大、五芒星、沙漏、歐拉房子）共 40 種一筆圖形。透過 IStraw 拐點偵測與 2D Procrustes 對齊演算法，提供即時熱力軌跡與結構診斷。",
           contactTag: "聯絡方式",
           contactHeading: "與我們聯絡",
           contactBody: "如需技術支援、問題回饋或商務合作，歡迎透過電子郵件聯繫：",
@@ -369,10 +369,10 @@
         },
         ja: {
           title: "Perfect Drawing 公式サポート",
-          subtitle: "Perfect Drawing 公式サポートページへようこそ。7つの幾何学図形を一筆書きで描き、リアルタイムの数学的精度スコアに挑戦しましょう。",
+          subtitle: "Perfect Drawing 公式サポートページへようこそ。6カテゴリ全40図形を一筆書きで描き、リアルタイムの数学的精度スコアに挑戦しましょう。完全オフライン・広告なし。",
           aboutTag: "アプリについて",
           aboutHeading: "精密幾何学ドローイングチャレンジ",
-          aboutBody: "Perfect Drawing は、円・三角形・正方形・五角形・六角形・星・ハートの7種類の図形に対応しています。黄金分割探索による幾何フィッティングと弧長重み付け評価により、リアルタイムの色彩変化と詳細な構造診断を提供します。",
+          aboutBody: "Perfect Drawing は、定番図形・直線と角度・数学曲線（楕円・渦巻き・サイン波・放物線・ハート）・星と自然・シンボル・マスター一筆書き（無限大・五芒星・オイラーの家）の全40図形に対応。IStraw角検出と2D Procrustes整合により、リアルタイムのヒートマップ採点と構造診断を提供します。",
           contactTag: "お問い合わせ",
           contactHeading: "サポート窓口",
           contactBody: "技術サポートやご意見・ご要望は、以下のメールアドレスまでご連絡ください：",
@@ -381,10 +381,10 @@
         },
         ko: {
           title: "Perfect Drawing 공식 지원",
-          subtitle: "Perfect Drawing 공식 지원 페이지에 오신 것을 환영합니다. 7가지 기하 도형을 한 번의 터치로 그리고 실시간 정밀도 점수에 도전하세요.",
+          subtitle: "Perfect Drawing 공식 지원 페이지에 오신 것을 환영합니다. 6개 카테고리 40가지 기하 도형을 한 번의 터치로 그리고 실시간 정밀도 점수에 도전하세요. 100% 오프라인·무광고.",
           aboutTag: "앱 소개",
           aboutHeading: "정밀 기하 드로잉 챌린지",
-          aboutBody: "Perfect Drawing은 원, 삼각형, 정사각형, 오각형, 육각형, 별, 하트 등 7가지 기하 도형 챌린지를 지원합니다. 황금분할 기하 피팅과 호 길이 가중 평가를 통해 실시간 색상 궤적, 구조 감점 진단 및 햅틱 피드백을 제공합니다.",
+          aboutBody: "Perfect Drawing은 클래식 기하, 직선과 각도, 수학 곡선(타원·나선·사인파·포물선·하트), 별과 자연, 상징 아이콘, 마스터 한붓그리기(무한대·오망성·오일러의 집) 등 40가지 도형을 지원합니다. IStraw 코너 감지 및 2D Procrustes 정렬로 실시간 히트맵 채점과 구조 진단을 제공합니다.",
           contactTag: "지원 및 문의",
           contactHeading: "문의하기",
           contactBody: "기술 지원, 피드백 또는 문의 사항은 아래 이메일로 연락해 주세요:",
@@ -393,10 +393,10 @@
         },
         de: {
           title: "Perfect Drawing — Offizieller Support",
-          subtitle: "Willkommen auf der offiziellen Support-Seite von Perfect Drawing. Meistere 7 klassische geometrische Formen in einem einzigen Zug mit mathematischer Echtzeit-Bewertung.",
+          subtitle: "Willkommen auf der offiziellen Support-Seite von Perfect Drawing. Meistere 40 geometrische Formen in 6 Kategorien in einem Zug – 100 % offline und werbefrei.",
           aboutTag: "Über die App",
           aboutHeading: "Präzisions-Geometrie-Herausforderung",
-          aboutBody: "Perfect Drawing fordert deine Hand-Augen-Koordination bei 7 Formen heraus: Kreis, Dreieck, Quadrat, Fünfeck, Sechseck, Stern und Herz. Mit kontinuierlicher Geometrie-Anpassung erhält jeder Strich sofortiges visuelles, diagnostisches und haptisches Feedback.",
+          aboutBody: "Perfect Drawing bietet 40 Ein-Strich-Herausforderungen in 6 Kategorien: Klassische Geometrie, Linien & Winkel, Mathematische Kurven (Ellipse, Spirale, Sinuswelle, Herz), Sterne & Natur, Symbole und Meister-Einzelstrich (Unendlichkeit, Pentagramm, Haus vom Nikolaus). Mit IStraw-Eckenerkennung und 2D-Procrustes-Analyse erhält jeder Strich sofortiges visuelles und haptisches Feedback.",
           contactTag: "Support & Kontakt",
           contactHeading: "Kontakt aufnehmen",
           contactBody: "Für technischen Support, Feedback oder Anfragen erreichst du uns per E-Mail:",
@@ -405,10 +405,10 @@
         },
         fr: {
           title: "Perfect Drawing — Assistance Officielle",
-          subtitle: "Bienvenue sur la page d'assistance officielle de Perfect Drawing. Maîtrisez 7 formes géométriques classiques d'un seul trait avec un score de précision en temps réel.",
+          subtitle: "Bienvenue sur la page d'assistance officielle de Perfect Drawing. Maîtrisez 40 formes géométriques en 6 catégories d'un seul trait — 100 % hors ligne et sans pub.",
           aboutTag: "À propos",
           aboutHeading: "Défi Géométrique de Précision",
-          aboutBody: "Perfect Drawing met au défi votre coordination sur 7 formes : Cercle, Triangle, Carré, Pentagone, Hexagone, Étoile et Cœur. Chaque tracé bénéficie d'une analyse géométrique instantanée, d'une carte thermique et d'un retour haptique.",
+          aboutBody: "Perfect Drawing met au défi votre précision sur 40 formes réparties en 6 catégories : Géométrie classique, Lignes et angles, Courbes mathématiques (Ellipse, Spirale, Sinusoïde, Cœur), Étoiles et nature, Symboles et Maître d'un trait (Infini, Pentagramme, Maison d'Euler). Chaque tracé bénéficie d'une analyse hybride IStraw et Procrustes 2D avec carte thermique instantanée.",
           contactTag: "Support & Contact",
           contactHeading: "Nous contacter",
           contactBody: "Pour toute assistance technique, remarque ou question, écrivez-nous par e-mail :",
@@ -417,10 +417,10 @@
         },
         es: {
           title: "Perfect Drawing — Soporte Oficial",
-          subtitle: "Bienvenido a la página oficial de soporte de Perfect Drawing. Domina 7 figuras geométricas clásicas de un solo trazo con puntuación matemática en tiempo real.",
+          subtitle: "Bienvenido a la página oficial de soporte de Perfect Drawing. Domina 40 figuras geométricas en 6 categorías de un solo trazo — 100 % sin conexión y sin anuncios.",
           aboutTag: "Sobre la App",
           aboutHeading: "Desafío de Precisión Geométrica",
-          aboutBody: "Perfect Drawing pone a prueba tu pulso en 7 figuras: Círculo, Triángulo, Cuadrado, Pentágono, Hexágono, Estrella y Corazón. Con ajuste geométrico continuo, cada trazo recibe retroalimentación visual, diagnóstica y háptica al instante.",
+          aboutBody: "Perfect Drawing pone a prueba tu pulso en 40 figuras en 6 categorías: Geometría clásica, Líneas y ángulos, Curvas matemáticas (Elipse, Espiral, Onda seno, Corazón), Estrellas y naturaleza, Símbolos y Maestro de un trazo (Infinito, Pentagrama, Casa de Euler). Con detección IStraw y alineación Procrustes 2D, cada trazo recibe mapa de calor y diagnóstico al instante.",
           contactTag: "Soporte y Contacto",
           contactHeading: "Contáctanos",
           contactBody: "Para soporte técnico, comentarios o consultas, escríbenos por correo electrónico:",
@@ -429,10 +429,10 @@
         },
         "pt-BR": {
           title: "Perfect Drawing — Suporte Oficial",
-          subtitle: "Bem-vindo à página oficial de suporte do Perfect Drawing. Domine 7 formas geométricas clássicas em um único traço com pontuação de precisão em tempo real.",
+          subtitle: "Bem-vindo à página oficial de suporte do Perfect Drawing. Domine 40 formas geométricas em 6 categorias em um único traço — 100% offline e sem anúncios.",
           aboutTag: "Sobre o App",
           aboutHeading: "Desafio de Precisão Geométrica",
-          aboutBody: "Perfect Drawing desafia sua coordenação motora em 7 formas: Círculo, Triângulo, Quadrado, Pentágono, Hexágono, Estrela e Coração. Com ajuste geométrico contínuo, cada traço recebe feedback visual, diagnóstico e tátil instantâneo.",
+          aboutBody: "Perfect Drawing desafia sua precisão em 40 formas organizadas em 6 categorias: Geometria clássica, Linhas e ângulos, Curvas matemáticas (Elipse, Espiral, Onda senoidal, Coração), Estrelas e natureza, Símbolos e Mestre de um traço (Infinito, Pentagrama, Casa de Euler). Com detecção IStraw e alinhamento Procrustes 2D, cada traço recebe mapa de calor e diagnóstico instantâneo.",
           contactTag: "Suporte e Contato",
           contactHeading: "Fale Conosco",
           contactBody: "Para suporte técnico, sugestões ou dúvidas, entre em contato por e-mail:",

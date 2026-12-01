@@ -1,22 +1,23 @@
 # Perfect Drawing Contest
 
-> Freehand one-stroke geometry precision game for iPhone, iPad, and iPhone Duo that scores your circle, star, heart, and polygons in real time — 100% offline and ad-free.
+> Freehand one-stroke geometry precision game for iPhone, iPad, and iPhone Duo featuring 40 shapes across 6 categories scored in real time — 100% offline and ad-free.
 
-Perfect Drawing Contest is an iPhone and iPad app that challenges you to draw a perfect circle and 6 classic geometric shapes freehand in one stroke — 100% offline, ad-free, and scored in real time with sub-degree mathematical accuracy.
+Perfect Drawing Contest is an iPhone and iPad app that challenges you to draw a perfect circle and 39 more geometric shapes freehand in one stroke — 100% offline, ad-free, and scored in real time with sub-degree mathematical accuracy.
 
 ## Key features
 
-- 7 Geometric Challenges: Master the Circle, Equilateral Triangle, Square, Regular Pentagon, Regular Hexagon, Five-Pointed Star, and Parametric Heart.
-- Sub-Degree Mathematical Fitting Engine: Powered by Kasa least-squares circle fitting, polar line-equation circumradius inversion, and Golden-Section continuous orientation optimization (under 0.05 deg alignment).
-- Real-Time Accuracy Score & Heatmap: Watch your stroke shift from ruby red to emerald green and championship gold as you draw, complete with live potential score estimation and a magnetic closure snap ring.
-- Instant Structural Diagnostics: Inspect post-round diagnostic pills for Closure Gap, Corner Sharpness, Edge Straightness, Radial Symmetry, and Multi-Loop Overlap.
-- Grandmaster Ranks & Score Cards: Earn A, S, and S+ Mastery badges across all 7 shapes and share crisp score cards in one tap.
+- 40 One-Stroke Challenges in 6 Categories: Explore Classic Geometry (Circle, Triangle, Square, Pentagon, Hexagon, Octagon, Golden Rectangle, Diamond, Trapezoid), Lines & Angles (Straight Line, Right Angle, Acute Angle, Checkmark, Zigzag, Staircase), Math Curves (Ellipse, Semicircle, Spiral, Sine Wave, Parabola, S-Curve, Heart), Stars & Nature (4/5/6-Point Stars, Crescent, Teardrop, Four-Leaf Clover, Leaf), Iconic Symbols (Cross, Arrow, Crown, Shield, Cloud), and Master One-Stroke (Infinity, Pentagram, Hourglass, Trefoil Knot, Lightning, Euler House).
+- Hybrid Mathematical Fitting Engine: Combines Kasa circle fitting, Fitzgibbon direct ellipse fitting, Archimedean spiral regression, closed-form 2D Procrustes alignment, IStraw corner detection, bidirectional Chamfer coverage, and Discrete Frechet order verification.
+- Real-Time Accuracy Score & Heatmap: Watch your stroke shift from ruby red to emerald green and championship gold as you draw, complete with magnetic closure snap rings for closed shapes and animated start-point shimmer guides for open and self-intersecting paths.
+- Instant Structural Diagnostics: Inspect post-round pills for Closure Gap, Corner Angles, Orientation Tilt, Spiral Spacing, Path Order, and Symmetry.
+- Shape Library, Grandmaster Ranks & Score Cards: Track A, S, and S+ Mastery badges across all 40 shapes and share crisp score cards in one tap.
 - Built for iPhone, iPad & iPhone Duo: Adaptive layouts across compact screens, Split View, and unfolded dual-screen displays, with instant switching across 9 global languages.
 
 ## Facts
 
 - Category: Games
 - Platform: iPhone / iPad
+- Current Version: 1.1.0
 
 ## Links
 
@@ -34,15 +35,15 @@ Yes. Perfect Drawing Contest runs 100% offline on iPhone, iPad, and iPhone Duo w
 
 ### Which geometric shapes can you practice in Perfect Drawing Contest?
 
-You can test your freehand precision across 7 geometric shapes in a single continuous stroke: Circle, Equilateral Triangle, Square, Regular Pentagon, Regular Hexagon, Five-Pointed Star, and Parametric Heart, earning A, S, and S+ Grandmaster ranks.
+You can test your freehand precision across 40 one-stroke shapes organized into 6 categories: Classic Geometry (Circle, Triangle, Square, Pentagon, Hexagon, Octagon, Golden Rectangle, Diamond, Trapezoid), Lines & Angles, Math Curves (Ellipse, Semicircle, Spiral, Sine Wave, Parabola, S-Curve, Heart), Stars & Nature, Iconic Symbols, and Master One-Stroke (Infinity, Pentagram, Hourglass, Trefoil Knot, Lightning, Euler House).
 
 ### How is freehand drawing accuracy calculated?
 
-The app uses Kasa least-squares circle fitting, polar circumradius inversion, and Golden-Section continuous angle optimization (under 0.05-degree precision) combined with arc-length weighted 5% trimmed deviation, 36-sector angular coverage, and closure-gap diagnostics.
+The app combines Kasa circle fitting, Fitzgibbon direct ellipse fitting, Archimedean spiral regression, closed-form 2D Procrustes alignment, IStraw corner detection, bidirectional Chamfer coverage, and Discrete Frechet path order analysis with arc-length weighted 5% trimmed deviation and strict 15-degree tilt diagnostics.
 
 ### Does Perfect Drawing Contest support iPad Split View and iPhone Duo?
 
-Yes. Version 1.0.2 includes native adaptive layouts for iPhone, 4-orientation iPad Split View, and iPhone Duo 5.4-inch cover and 7.6-inch unfolded displays with 50/50 crease-safe action buttons.
+Yes. Version 1.1.0 includes native adaptive layouts for iPhone, 4-orientation iPad Split View, and iPhone Duo 5.4-inch cover and 7.6-inch unfolded displays with a 4-column crease-safe Shape Library and 50/50 Result controls.
 
 ### Which languages are supported inside the app?
 
