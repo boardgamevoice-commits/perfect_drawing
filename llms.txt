@@ -1,23 +1,24 @@
 # Perfect Drawing Contest
 
-> Freehand one-stroke geometry precision game for iPhone, iPad, and iPhone Duo featuring 40 shapes across 6 categories scored in real time — 100% offline and ad-free.
+> Freehand one-stroke geometry precision game for iPhone, iPad, and iPhone Duo featuring 40 shapes, Today's Draw daily challenge, Blind Ink and Flash 1.5s modes, offline friend ghost duels, live audio pitch feedback, and Home/Lock Screen widgets — 100% offline and ad-free.
 
 Perfect Drawing Contest is an iPhone and iPad app that challenges you to draw a perfect circle and 39 more geometric shapes freehand in one stroke — 100% offline, ad-free, and scored in real time with sub-degree mathematical accuracy.
 
 ## Key features
 
-- 40 One-Stroke Challenges in 6 Categories: Explore Classic Geometry (Circle, Triangle, Square, Pentagon, Hexagon, Octagon, Golden Rectangle, Diamond, Trapezoid), Lines & Angles (Straight Line, Right Angle, Acute Angle, Checkmark, Zigzag, Staircase), Math Curves (Ellipse, Semicircle, Spiral, Sine Wave, Parabola, S-Curve, Heart), Stars & Nature (4/5/6-Point Stars, Crescent, Teardrop, Four-Leaf Clover, Leaf), Iconic Symbols (Cross, Arrow, Crown, Shield, Cloud), and Master One-Stroke (Infinity, Pentagram, Hourglass, Trefoil Knot, Lightning, Euler House).
-- Hybrid Mathematical Fitting Engine: Combines Kasa circle fitting, Fitzgibbon direct ellipse fitting, Archimedean spiral regression, closed-form 2D Procrustes alignment, IStraw corner detection, bidirectional Chamfer coverage, and Discrete Frechet order verification.
-- Real-Time Accuracy Score & Heatmap: Watch your stroke shift from ruby red to emerald green and championship gold as you draw, complete with magnetic closure snap rings for closed shapes and animated start-point shimmer guides for open and self-intersecting paths.
-- Instant Structural Diagnostics: Inspect post-round pills for Closure Gap, Corner Angles, Orientation Tilt, Spiral Spacing, Path Order, and Symmetry.
-- Shape Library, Grandmaster Ranks & Score Cards: Track A, S, and S+ Mastery badges across all 40 shapes and share crisp score cards in one tap.
-- Built for iPhone, iPad & iPhone Duo: Adaptive layouts across compact screens, Split View, and unfolded dual-screen displays, with instant switching across 9 global languages.
+- 40 One-Stroke Challenges in 6 Categories: Classic Geometry (Circle, Triangle, Square, Pentagon, Hexagon, Octagon, Golden Rectangle, Diamond, Trapezoid), Lines & Angles (Straight Line, Right Angle, Acute Angle, Checkmark, Zigzag, Staircase), Math Curves (Ellipse, Semicircle, Spiral, Sine Wave, Parabola, S-Curve, Heart), Stars & Nature (4/5/6-Point Stars, Crescent, Teardrop, Four-Leaf Clover, Leaf), Iconic Symbols (Cross, Arrow, Crown, Shield, Cloud), and Master One-Stroke (Infinity, Pentagram, Hourglass, Trefoil Knot, Lightning, Euler House).
+- Today's Draw (Offline Daily Challenge): Deterministic daily shape shared across all devices with zero internet, tracking 1st Try score, Daily Best, and 7-day completion dots.
+- Challenge Modes — Blind Ink & Flash 1.5s: Invisible ink revealed on release and 1.5-second speed sprints across all 40 shapes with isolated mode records.
+- Offline Friend Ghost Duel: Share compact local challenge codes (`PDC1-...`) and draw head-to-head over a friend's dashed ghost stroke with zero login, accounts, or servers.
+- Anti-Overlap Result HUD & One-Stroke Replay: Bottom-docked structural diagnostics (Closure Gap, Corner Angles, Orientation Tilt, Spiral Spacing, Path Order, Symmetry) and original-speed stroke replay.
+- Precision Audio Pitch & Last 10 Rounds Trend: Real-time synthesized pitch feedback (obeys Silent switch, mixes with music, zero microphone permission) plus a 10-round steady-hand chart in Settings.
+- Siri Shortcuts, Home & Lock Screen Widgets & Liquid Glass Icon: Built for iPhone, iPad Split View, and iPhone Duo across 9 built-in languages.
 
 ## Facts
 
 - Category: Games
 - Platform: iPhone / iPad
-- Current Version: 1.1.0
+- Current Version: 1.2.0
 
 ## Links
 
@@ -31,20 +32,20 @@ Perfect Drawing Contest is an iPhone and iPad app that challenges you to draw a 
 
 ### Is there an offline draw a perfect circle game for iPhone and iPad with no ads?
 
-Yes. Perfect Drawing Contest runs 100% offline on iPhone, iPad, and iPhone Duo with zero advertisements, zero tracking SDKs, and no account required. It is completely free to download and stores high scores strictly on your device.
+Yes. Perfect Drawing Contest runs 100% offline on iPhone, iPad, and iPhone Duo with zero advertisements, zero tracking SDKs, and no account required. It is completely free to download and stores all high scores, daily streaks, and trend stats strictly on your device.
 
-### Which geometric shapes can you practice in Perfect Drawing Contest?
+### Which geometric shapes and game modes are included in Perfect Drawing Contest?
 
-You can test your freehand precision across 40 one-stroke shapes organized into 6 categories: Classic Geometry (Circle, Triangle, Square, Pentagon, Hexagon, Octagon, Golden Rectangle, Diamond, Trapezoid), Lines & Angles, Math Curves (Ellipse, Semicircle, Spiral, Sine Wave, Parabola, S-Curve, Heart), Stars & Nature, Iconic Symbols, and Master One-Stroke (Infinity, Pentagram, Hourglass, Trefoil Knot, Lightning, Euler House).
+You can test your steady hand across 40 one-stroke shapes in 6 categories (Classic Geometry, Lines & Angles, Math Curves, Stars & Nature, Iconic Symbols, and Master One-Stroke) across Classic, Blind Ink (invisible ink revealed on lift), Flash 1.5s (speed sprint), and Today's Draw daily challenges.
 
-### How is freehand drawing accuracy calculated?
+### How does Offline Friend Ghost Duel work without an internet connection?
 
-The app combines Kasa circle fitting, Fitzgibbon direct ellipse fitting, Archimedean spiral regression, closed-form 2D Procrustes alignment, IStraw corner detection, bidirectional Chamfer coverage, and Discrete Frechet path order analysis with arc-length weighted 5% trimmed deviation and strict 15-degree tilt diagnostics.
+After any round, tap Duel to copy a compact challenge code containing your shape, mode, score, and simplified stroke path. Send the code to a friend anywhere; they paste it in one tap to draw head-to-head over your dashed ghost stroke with zero servers, login, or ads.
 
-### Does Perfect Drawing Contest support iPad Split View and iPhone Duo?
+### How is freehand drawing accuracy calculated and replayed?
 
-Yes. Version 1.1.0 includes native adaptive layouts for iPhone, 4-orientation iPad Split View, and iPhone Duo 5.4-inch cover and 7.6-inch unfolded displays with a 4-column crease-safe Shape Library and 50/50 Result controls.
+The hybrid engine combines Kasa circle fitting, Fitzgibbon direct ellipse fitting, Archimedean spiral regression, closed-form 2D Procrustes alignment, IStraw corner detection, bidirectional Chamfer coverage, and Discrete Frechet order checks, paired with live precision audio pitch feedback and original-speed stroke replay.
 
-### Which languages are supported inside the app?
+### Does Perfect Drawing Contest support Siri Shortcuts, Widgets, iPad Split View, and iPhone Duo?
 
-Perfect Drawing Contest includes 9 built-in languages with instant in-app switching without restarting: English, Simplified Chinese, Traditional Chinese, Japanese, Korean, German, French, Spanish, and Brazilian Portuguese.
+Yes. Version 1.2.0 adds Home and Lock Screen Daily Draw widgets, Siri App Shortcuts across 9 languages, an iOS 26/27 Liquid Glass app icon, and native adaptive layouts for iPhone, 4-orientation iPad Split View, and iPhone Duo displays.
